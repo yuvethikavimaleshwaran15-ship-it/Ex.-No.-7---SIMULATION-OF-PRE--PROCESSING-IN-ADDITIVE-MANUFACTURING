@@ -44,9 +44,16 @@
 ![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
 
 ## Output:
+<img width="1897" height="936" alt="Screenshot 2026-12-08 105310" src="https://github.com/user-attachments/assets/1d51d7b0-5a2e-4ce6-ab6d-e7e20dc159a5" />
+<img width="1897" height="882" alt="Screenshot 2026-12-08 105328" src="https://github.com/user-attachments/assets/94b0e5ed-4427-4177-9b5c-764ccc120890" />
+<img width="1887" height="877" alt="Screenshot 2026-12-08 105349" src="https://github.com/user-attachments/assets/4d80a192-b9fe-48a2-be57-1c210e4d5187" />
+<img width="1892" height="880" alt="Screenshot 2026-12-08 105403" src="https://github.com/user-attachments/assets/d74ddbec-bbf1-4f9a-811b-c14aaafac3c3" />
+<img width="1878" height="883" alt="Screenshot 2026-12-08 105433" src="https://github.com/user-attachments/assets/7fb57b31-dbbc-4193-8ce2-5c977ee4e47e" />
+<img width="1907" height="867" alt="Screenshot 2026-12-08 105416" src="https://github.com/user-attachments/assets/85e71ae4-8c49-4d88-bf82-f9a7d2aaec4a" />
 
-### Name:
-### Register Number:
+
+### Name: Yuvethika V
+### Register Number: 26016105
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
